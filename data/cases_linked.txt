@@ -35,12 +35,12 @@
 옥수수	['옥수수']	Zea mays	6
 인삼	['인삼']	Panax ginseng	5
 장미	['장미']	Rosa 	5
+결구상추(양상추)	['상추']	Lactuca sativa	5
 생강	['생강']	Zingiber officinale	5
 떫은감	['감나무']	Diospyros kaki	5
 롱빈	['롱빈']	Vigna unguiculata subsp. sesquipedalis	5
 참깨	['참깨']	Sesamum indicum	4
 무	['무']	Raphanus sativus	4
-결구상추(양상추)	['상추']	Lactuca sativa	4
 단호박	['단호박']	Cucurbita maxima	4
 호박	['애호박']	Cucurbita moschata	4
 잎들깨	['들깨']	Perilla frutescens	4
